@@ -24,11 +24,11 @@ public class Main {
 
         // Task 3
         System.out.println("\nTask 3");
-        int Ypopulation = 12_000_000;
+        int populationY = 12_000_000;
         for (int year = 1; year <= 10; year++) {
-            Ypopulation += (Ypopulation / 1000) * 17;
-            Ypopulation -= (Ypopulation / 1000) * 8;
-            System.out.println("Год " + year + ", численность населения составляет " + Ypopulation);
+            populationY += (populationY / 1000) * 17;
+            populationY -= (populationY / 1000) * 8;
+            System.out.println("Год " + year + ", численность населения составляет " + populationY);
         }
 
         // Task 4
